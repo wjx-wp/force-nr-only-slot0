@@ -1,0 +1,6 @@
+id=force_nr_only_slot0
+name=Force NR Only - SIM Slot 1
+version=1.0.0
+versionCode=100
+author=wjx-wp
+description=Keeps physical SIM slot 1 on 5G NR-only and disables Xiaomi 5G power saving. SIM slot 2 is never modified.
